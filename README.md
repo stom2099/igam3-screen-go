@@ -10,6 +10,19 @@ One static binary (~3 MB, fonts embedded), no Python, no runtime, no root.
   (the clock: 168×50 px each second instead of the whole 480×320 frame).
 - Glyphs are rasterized once and cached; the heap is capped at 16 MB.
 
+## Quick install (one command)
+
+As your **normal user** (not root, not `sudo`), on x86-64 or ARM64 Linux:
+
+```bash
+curl -fsSL -o /tmp/igam3-installer.run https://github.com/stom2099/igam3-screen-go/releases/download/v0.1.0/igam3-screen-go-installer-0.1.0.run && bash /tmp/igam3-installer.run
+```
+
+Add options at the end, e.g. `bash /tmp/igam3-installer.run --name "My node" --tag example.com --brightness 70`.
+Uninstall: `bash /tmp/igam3-installer.run --uninstall`. All versions: [Releases](https://github.com/stom2099/igam3-screen-go/releases).
+
+(`curl ... | bash` does not work: the installer reads its own file to unpack the binaries.)
+
 ## Install on another machine
 
 Copy `igam3-screen-go-installer-<version>.run` to the machine (USB stick, `scp`...), then as your **normal user**
