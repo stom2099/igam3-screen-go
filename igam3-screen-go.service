@@ -1,0 +1,13 @@
+[Unit]
+Description=iGam3 M1 built-in screen - light Go dashboard
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/igam3-screen-go -brightness 50
+Restart=always
+RestartSec=5
+TimeoutStopSec=10
+
+[Install]
+WantedBy=default.target
